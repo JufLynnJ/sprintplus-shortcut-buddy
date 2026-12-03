@@ -135,3 +135,6 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
+<footer className="py-4 text-center text-xs text-slate-500">
+  &copy; 2026 Juf Lynn
+</footer>
