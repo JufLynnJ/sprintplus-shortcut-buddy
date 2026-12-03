@@ -132,9 +132,10 @@ function RootComponent() {
       </nav>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
+      <footer className="py-4 text-center text-xs text-slate-500">
+  &copy; 2026 Juf Lynn
+</footer>
     </QueryClientProvider>
   );
 }
-<footer className="py-4 text-center text-xs text-slate-500">
-  &copy; 2026 Juf Lynn
-</footer>
+
